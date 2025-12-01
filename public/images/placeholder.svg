@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#F3F4F6"/>
+  <path d="M200 150C200 155.523 195.523 160 190 160C184.477 160 180 155.523 180 150C180 144.477 184.477 140 190 140C195.523 140 200 144.477 200 150Z" fill="#9CA3AF"/>
+  <path d="M200 120V110M200 190V180M120 150H130M270 150H280M138.64 161.36L146.07 168.79M161.36 138.64L168.79 131.21M138.64 138.64L146.07 131.21M161.36 161.36L168.79 168.79" stroke="#9CA3AF" stroke-width="2" stroke-linecap="round"/>
+  <rect x="0.5" y="0.5" width="399" height="299" stroke="#E5E7EB" stroke-dasharray="4 4"/>
+</svg>
